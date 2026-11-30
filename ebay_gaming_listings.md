@@ -445,7 +445,7 @@ Prices are tracked on the **Gaming Listings** tab of `ram_bulk_pricing.xlsx`.
 
 # Batch 17 - DDR4 singles
 
-## G50. $36.99
+## G50. $36.99 - SOLD $36.99 (Nov 25)
 
 **Title (78 characters):** G.Skill Ripjaws V 12GB (3x4GB) DDR4 2400 CL15 F4-2400C15D-8GVR Red Desktop RAM
 
@@ -529,7 +529,7 @@ Prices are tracked on the **Gaming Listings** tab of `ram_bulk_pricing.xlsx`.
 
 *Pricing note (for you):* Laptop kit. Bulk value 2 x $54.50 = $109 (16GB DDR4-2666 laptop row). Priced $99.99 (about 92%) because the modules have no maker label. Identified in another chat from the Micron chip code D9TGG (read there as MT40A1G8SA-075:E, 8Gb DDR4-2666) x 16 chips = 16GB 2Rx8; not independently verified here. Confirm 16GB 2666 in a laptop BIOS before posting. Accept offers from about $90. Added Nov 13.
 
-## G59. $99.99 (second set of G58)
+## G59. $99.99 (second set of G58) - SOLD Nov 30 for $99.99
 
 Same listing as G58, which sold at $99.99 full price. On eBay use **Sell similar** on the sold G58 listing, swap in photos of this set, and update the inventory sticker numbers in the description (or remove them). Confirm the chips read Micron D9TGG (16 per stick) before posting.
 
