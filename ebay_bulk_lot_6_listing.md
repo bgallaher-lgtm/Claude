@@ -45,3 +45,7 @@ Bulk lot of 157 DDR4 RAM sticks, laptop SODIMM and desktop DIMM, mixed speeds an
 | **Total** | | | **157** | | **$3,716.00** |
 
 Need only part of the lot? Message me and I can split it by size or speed and adjust the price.
+
+---
+
+**Nov 30, 2026 partial refund:** buyer reported 14 bad sticks (3x 4GB, 9x 8GB, 2x 16GB) plus one possibly short. Refunded $375 through the return request; buyer accepted and keeps the bad sticks. Net for Lot 6: $3,474.99 (sold $3,849.99).
