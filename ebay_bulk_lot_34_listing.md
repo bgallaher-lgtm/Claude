@@ -5,7 +5,7 @@ Lot of 65 DDR4 RAM 412GB Desktop Laptop 2GB 4GB 8GB 16GB 2133 2400 2666 3200
 
 **Price:** $1,249.99 (65 sticks, about $19.23 each). Bulk Pricing value $1,305 (see the `Lot 34 - DDR4 Mixed 65` tab), so this is about 96% of value. Lot 22 sold at 92% and Lot 33 at 98%. Best Offer: auto-accept $1,175, auto-decline under $1,100. Free shipping (about 2.5 lb).
 
-**Before listing:** one Micron 4GB DDR4-2133 desktop stick (MTA8ATF51264AZ-2G1B1) is marked "TEST" in marker. Run it on the tester; if it fails, pull it, change the title to 64 sticks / 408GB and the price to $1,239.99.
+**TEST stick:** the Micron 4GB DDR4-2133 desktop stick marked "TEST" passed the tester on Dec 2, so all 65 sticks stay in the lot.
 
 Built Dec 2 from a full recount of all unlisted DDR4 (11 photo batches). Two ECC/registered sticks were pulled (SK hynix 16GB ECC UDIMM HMA82GU7MFR8N-TF to Held Inventory; SK hynix 4GB RDIMM HMA451R7MFR8N-TF to trade). Not enough 8GB DDR4-2133 sticks for a Lot 33 recipe, so the Recipe Lots on-hand counts were reset to 0.
 
