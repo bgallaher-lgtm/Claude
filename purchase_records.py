@@ -19,7 +19,10 @@ data=[("PR-2026-001","October 15, 2026",[("Regular RAM",5,70.00,350.00)],None),
  ("PR-2026-004","October 30, 2026",[("Regular RAM",17,70.00,1190.00),("Server/Gaming RAM (heat spreaders)",29,50.00,1450.00)],None),
  ("PR-2026-005","November 4, 2026",[("Regular RAM",2,70.00,140.00)],None),
  ("PR-2026-006","November 10, 2026",[("Regular RAM",40,70.00,2800.00),("Gaming RAM (heat spreaders)",10,50.00,500.00)],None),
- ("PR-2026-007","November 20, 2026",[("Regular RAM",50,70.00,3500.00)],None)]
+ ("PR-2026-007","November 20, 2026",[("Regular RAM",50,70.00,3500.00)],None),
+ ("PR-2026-008","November 19, 2026",[("Regular RAM",10,70.00,700.00)],
+  "Logged after PR-2026-007, so it carries the later record number. A pound-for-pound trade made the same day involved no cash and is not shown."),
+ ("PR-2026-009","December 29, 2026",[("Regular RAM",35,70.00,2450.00)],None)]
 foot="This is a purchase record prepared by the buyer from their own purchase log. It was not issued by the seller."
 def money(v): return f"${v:,.2f}"
 def lbs(v): return f"{v:g}"
